@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "shiny-apps.html",
+    "href": "shiny-apps.html",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "In Step 2, you learned how to build an interactive web app using Shiny. Let’s assume that your coworkers are interested in learning about it and assume that you are helping them. Create a lecture note that you can use to teach the person. This will become part of the website under “Essay on Shiny Apps.”"
+  },
+  {
+    "objectID": "shiny-apps.html#create-a-folder-for-the-project",
+    "href": "shiny-apps.html#create-a-folder-for-the-project",
+    "title": "Essay on Shiny Apps",
+    "section": "1. Create a folder for the project",
+    "text": "1. Create a folder for the project"
+  },
+  {
+    "objectID": "shiny-apps.html#creating-a-new-shiny-app",
+    "href": "shiny-apps.html#creating-a-new-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "2. Creating a new shiny app",
+    "text": "2. Creating a new shiny app\nTo create a new Shiny app, you can start from a template:\n\nOpen the Project Folder -&gt; File -&gt; New File -&gt; Shiny Web App\n\nA File for the Shiny app is now created."
+  },
+  {
+    "objectID": "shiny-apps.html#three-important-parts-of-shiny-app",
+    "href": "shiny-apps.html#three-important-parts-of-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "3. Three important parts of shiny app",
+    "text": "3. Three important parts of shiny app\n\n3.1 User Interface\nAs a template (sample app), you can see the UI already in the file.\n(A) First function: The UI collects input from users:\n\na drop-down list of options with selectInput()\n\nCan be done in different formats depending on the type of input you want to collect:\n\nbox for typing input with textInput()\nnumeric slider with sliderInput()\n\n(B) Second function: Shows output to users once it has been handled by the server\n\nThe output object must first be generated (and named) by the server\n\nlines of text with textOutput()\nsummary table / tibble with tableOutput()\nggplot / other plot with plotOutput()\n\n\n(C) Both collecting input and showing output takes place within a fluidPage()\n\n\n3.2 Server function\n\nTakes the users input, does something to it, and returns it as an output object\nInput is read-only from the server\nInput has to be read into a reactive context like renderText(), renderPlot() or reactive()\n\n\n\n3.3 Run the shinyApp\n\nshinyApp(ui, server)"
+  },
+  {
+    "objectID": "shiny-apps.html#declarative-programming",
+    "href": "shiny-apps.html#declarative-programming",
+    "title": "Essay on Shiny Apps",
+    "section": "4. Declarative programming",
+    "text": "4. Declarative programming\n\nShiny is based on declarative programming, so the mentality is a little different to R programming (which is imperative)\n\nR: “paste together ‘hello’ and the user’s name, then send it to output\\(greeting\" (IMPERATIVE)\nShiny: \"if and when you need to send output\\)greeting to the browser, this is how you should do that” (DECLARATIVE)\nR: “ERROR – You misspelled your variable name as”greting” !!” Shiny: “Okay, if I ever need to use”greting”, now I know how to make it – no problem here! Guess you just don’t want any output!”\nR: Order of lines matters! Top to bottom please. Shiny: I use whatever line I need, based on reactive dependencies – order doesn’t really matter much to me.\nR: Functions are useful when things get long, but just writing out what you want to happen in order usually does the trick. Shiny: Functions help you understand and debug a lot and are basically essential!"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Alejandro Camara",
+    "section": "",
+    "text": "Before graduating, I aim to secure an internship where I can gain hands-on experience and expand my skill set. My short-term goal is to transition into a full-time position, where I can continue to grow and become a valuable contributor."
+  },
+  {
+    "objectID": "index.html#career-aspiration",
+    "href": "index.html#career-aspiration",
+    "title": "Alejandro Camara",
+    "section": "",
+    "text": "Before graduating, I aim to secure an internship where I can gain hands-on experience and expand my skill set. My short-term goal is to transition into a full-time position, where I can continue to grow and become a valuable contributor."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Alejandro Camara",
+    "section": "Skills",
+    "text": "Skills\n\nBilingual in English and Spanish.\nMicrosoft Office Skills: Excel, Word, PowerPoint, Outlook.\nCritical Thinking\nTime Management\nDecision Making"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Alejandro Camara",
+    "section": "Education",
+    "text": "Education\nCalifornia State Polytechnic University, Pomona\nBachelor of Science in Business Administration\nConcentrations: International Business and Marketing Management"
+  },
+  {
+    "objectID": "shiny-live.html",
+    "href": "shiny-live.html",
+    "title": "Essay on Shiny Live",
+    "section": "",
+    "text": "In Step 3, you learned about serverless Shiny Apps with “Shinylive.” What is Shinylive? Assume that you are also explaining it to your coworkers. How does it differ from the traditional Shiny app introduced in Step 2? What are the pros and cons of Shinylive in comparison with Shiny Apps? These lecture notes will become your “Essay on Shiny Live” part of the website."
+  },
+  {
+    "objectID": "shiny-live.html#what-is-shinylive",
+    "href": "shiny-live.html#what-is-shinylive",
+    "title": "Essay on Shiny Live",
+    "section": "What is Shinylive?",
+    "text": "What is Shinylive?\nBarret, from the Posit-Shiny Team, mentions that Shiny live takes the server, where R is in the isolated server, somewhere else that is not on your machine. It moves that R instance to the person’s machine into their browser. They don’t have to have anything installed, nor any packages on their machine. Just go to the URL, wait a little bit for everything to be downloaded the first time and then you have a fully functioning R session. Essentially, the server goes away, you don’t need it."
+  },
+  {
+    "objectID": "shiny-live.html#how-does-it-differ-from-the-traditional-shiny-app-introduced-in-step-2",
+    "href": "shiny-live.html#how-does-it-differ-from-the-traditional-shiny-app-introduced-in-step-2",
+    "title": "Essay on Shiny Live",
+    "section": "How does it differ from the traditional Shiny app introduced in Step 2?",
+    "text": "How does it differ from the traditional Shiny app introduced in Step 2?\nShinylive\n\nJust need someplace to distribute the files, don’t need to be an actual big expensive shiny server\nshinylive::export()\n\nProvide Shiny app folder\nExports to a {webr} Shiny app folder\nRequirement\n\nThe exported folder must be hosted."
+  },
+  {
+    "objectID": "shiny-live.html#what-are-the-pros-and-cons-of-shinylive-in-comparison-with-shiny-apps",
+    "href": "shiny-live.html#what-are-the-pros-and-cons-of-shinylive-in-comparison-with-shiny-apps",
+    "title": "Essay on Shiny Live",
+    "section": "What are the pros and cons of Shinylive in comparison with Shiny Apps?",
+    "text": "What are the pros and cons of Shinylive in comparison with Shiny Apps?\nPros\n\nGithub Pages + GitHub Actions\n\nwe can have both automatically export and host your exported shiny live app.\n\n\nCons\n\nWith shiny live there are no secrets. If the whole app is in the browser, then users can inspect everything within the app."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]
