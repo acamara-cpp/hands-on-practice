@@ -1,0 +1,68 @@
+---
+title: "Essay on Shiny Apps"
+---
+
+In Step 2, you learned how to build an interactive web app using Shiny. Let's assume that your coworkers are interested in learning about it and assume that you are helping them. Create a lecture note that you can use to teach the person. This will become part of the website under "Essay on Shiny Apps."
+
+## 1. Create a folder for the project
+
+## 2. Creating a new shiny app
+
+To create a new Shiny app, you can start from a template:
+
+- Open the Project Folder -\> File -\> New File -\> Shiny Web App
+
+A File for the Shiny app is now created.
+
+## 3. Three important parts of shiny app
+
+### 3.1 User Interface
+
+As a template (sample app), you can see the UI already in the file.
+
+\(A\) First function: The UI collects input from users:
+
+- a drop-down list of options with `selectInput()`
+
+Can be done in different formats depending on the type of input you want to collect:
+
+- box for typing input with `textInput()`
+
+- numeric slider with `sliderInput()`
+
+\(B\) Second function: Shows output to users once it has been handled by the server
+
+- The output object must first be generated (and named) by the server
+
+  - lines of text with `textOutput()`
+
+  - summary table / tibble with `tableOutput()`
+
+  - ggplot / other plot with `plotOutput()`
+
+\(C\) Both collecting input and showing output takes place within a `fluidPage()`
+
+### 3.2 Server function
+
+- Takes the users input, does something to it, and returns it as an output object
+
+- Input is read-only from the server
+
+- Input has to be read into a reactive context like `renderText()`, `renderPlot()` or `reactive()`
+
+### 3.3 Run the shinyApp
+
+- `shinyApp(ui, server)`
+
+## 4. Declarative programming 
+
+- Shiny is based on *declarative* programming, so the mentality is a little different to R programming (which is *imperative*)
+
+R: "paste together ‘hello’ and the user’s name, then send it to output$greeting" (IMPERATIVE)
+Shiny: "if and when you need to send output$greeting to the browser, this is how you should do that" (DECLARATIVE)
+
+R: "ERROR -- You misspelled your variable name as "greting" !!" Shiny: "Okay, if I ever need to use "greting", now I know how to make it -- no problem here! Guess you just don't want any output!"
+
+R: Order of lines matters! Top to bottom please. Shiny: I use whatever line I need, based on reactive dependencies -- order doesn't really matter much to me.
+
+R: Functions are useful when things get long, but just writing out what you want to happen in order usually does the trick. Shiny: Functions help you understand and debug a lot and are basically essential!

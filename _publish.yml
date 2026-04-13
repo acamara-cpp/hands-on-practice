@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: 65f6dffd-ab02-417a-8ce8-ccdf06cac4db
+      url: https://acamara-cpp.quarto.pub/home

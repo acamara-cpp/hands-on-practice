@@ -1,0 +1,37 @@
+---
+title: "Essay on Shiny Live"
+---
+
+In Step 3, you learned about serverless Shiny Apps with "Shinylive." What is Shinylive? Assume that you are also explaining it to your coworkers. How does it differ from the traditional Shiny app introduced in Step 2? What are the pros and cons of Shinylive in comparison with Shiny Apps? These lecture notes will become your "Essay on Shiny Live" part of the website.
+
+## What is Shinylive?
+
+Barret, from the Posit-Shiny Team, mentions that Shiny live takes the server, where R is in the isolated server, somewhere else that is not on your machine. It moves that R instance to the person's machine into their browser. They don't have to have anything installed, nor any packages on their machine. Just go to the URL, wait a little bit for everything to be downloaded the first time and then you have a fully functioning R session. Essentially, the server goes away, you don't need it.
+
+## How does it differ from the traditional Shiny app introduced in Step 2?
+
+[**Shinylive**]{.underline}
+
+- Just need someplace to distribute the files, don't need to be an actual big expensive shiny server
+
+- `shinylive::export()`
+
+  - Provide Shiny app folder
+
+  - Exports to a {webr} Shiny app folder
+
+  - Requirement
+
+    - The exported folder must be hosted.
+
+## What are the pros and cons of Shinylive in comparison with Shiny Apps?
+
+[**Pros**]{.underline}
+
+- Github Pages + GitHub Actions
+
+  - we can have both automatically export and host your exported shiny live app.
+
+[**Cons**]{.underline}
+
+- With shiny live there are no secrets. If the whole app is in the browser, then users can inspect everything within the app.
